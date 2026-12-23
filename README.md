@@ -37,7 +37,7 @@
 
 I'm a **Computer Science (Artificial Intelligence) graduate** focused on **AI Engineering and Data Engineering**, with hands-on experience developing AI-powered applications and data-driven solutions.
 
-During my **six-month internship**, I applied AI engineering skills to real-world projects, gaining practical experience in **AI application development, sentiment analysis, system integration, and collaborative software development**.
+During my **six-month internship**, I applied AI engineering skills to real world projects, gaining practical experience in **AI application development, sentiment analysis, system integration, and collaborative software development**.
 
 My technical expertise includes **Python, SQL, Pandas, NumPy, scikit-learn, FastAPI, MySQL, and Power BI**, with experience in machine learning, data preprocessing, feature engineering, database design, REST APIs, and workflow automation.
 
