@@ -1,7 +1,11 @@
 <div align="center">
 
 <!-- Profile banner: update the text or colors in the Capsule Render URL to customize it. -->
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=230&amp;color=0:4A2B69,100:346E7B&amp;text=Abdelrahman%20Amr&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=48&amp;desc=AI%20Engineer%20%7C%20Data%20Engineer&amp;descSize=23&amp;descAlignY=72&amp;section=header" alt="Abdelrahman Amr — AI Engineer | Data Engineer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=105&amp;color=0:4A2B69,100:346E7B&amp;section=header" alt="" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=46&amp;duration=2800&amp;pause=1800&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=750&amp;height=76&amp;lines=Abdelrahman+Amr" alt="Abdelrahman Amr" />
+
+<h3 align="center">AI Engineer | Data Engineer</h3>
 
 <!-- Animated Typing -->
 <div align="center">
@@ -46,83 +50,59 @@ I'm passionate about **building intelligent systems, developing efficient data p
 
 
 
-## Technical Skills
+<h2 align="center">Technical Skills</h2>
 
-**AI & Machine Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F89939?style=flat-square&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-D6A315?style=flat-square&logo=huggingface&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-8B5CF6?style=flat-square)
-![LLMs](https://img.shields.io/badge/LLMs-6366F1?style=flat-square)
-![Embeddings](https://img.shields.io/badge/Embeddings-0D9488?style=flat-square)
-
-Model Training · Evaluation · Sentence Transformers
-
----
-
-**Data Engineering & Analytics**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-6366F1?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-4D9BC3?style=flat-square&logo=numpy&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-CA9900?style=flat-square)
-
-Data Pipelines · Feature Engineering · Data Modeling
-
----
-
-**Backend & Automation**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-2563EB?style=flat-square)
-![Scrapy](https://img.shields.io/badge/Scrapy-60A33E?style=flat-square&logo=scrapy&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-2988A8?style=flat-square&logo=pytest&logoColor=white)
-
-LLM Integration · JWT · Web Scraping · API Testing
-
----
-
-**Development & Infrastructure**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-24292E?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-
-Version Control · Cloud Fundamentals · Shell Scripting
-
----
-
-
-
-<h2 align="center">Connect with Me</h2>
-
+<h3 align="center">AI &amp; Machine Learning</h3>
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdelrahmanamr1/"
-     target="_blank"
-     rel="noopener noreferrer">
-    <img src="./assets/icons/linkedin.svg"
-         width="48"
-         height="48"
-         alt="LinkedIn"
-         title="Connect on LinkedIn" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:abdelrahman00737@gmail.com"
-     target="_blank"
-     rel="noopener noreferrer">
-    <img src="./assets/icons/gmail.svg"
-         width="48"
-         height="48"
-         alt="Email"
-         title="Send me an email" />
-  </a>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F89939?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-D6A315?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/NLP-8B5CF6?style=for-the-badge" alt="NLP" />
+  <img src="https://img.shields.io/badge/LLMs-6366F1?style=for-the-badge" alt="LLMs" />
+  <img src="https://img.shields.io/badge/Embeddings-0D9488?style=for-the-badge" alt="Embeddings" />
+  <br />
+  Model Training · Evaluation · Sentence Transformers
+</p>
+
+---
+
+<h3 align="center">Data Engineering &amp; Analytics</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/Pandas-6366F1?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-4D9BC3?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Power%20BI-CA9900?style=for-the-badge" alt="Power BI" />
+  <br />
+  Data Pipelines · Feature Engineering · Data Modeling
+</p>
+
+---
+
+<h3 align="center">Backend &amp; Automation</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&amp;logo=n8n&amp;logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/REST%20APIs-2563EB?style=for-the-badge" alt="REST API" />
+  <img src="https://img.shields.io/badge/Scrapy-60A33E?style=for-the-badge&amp;logo=scrapy&amp;logoColor=white" alt="Scrapy" />
+  <img src="https://img.shields.io/badge/Pytest-2988A8?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="Pytest" />
+  <br />
+  LLM Integration · JWT · Web Scraping · API Testing
+</p>
+
+---
+
+<h3 align="center">Development &amp; Infrastructure</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-24292E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge" alt="AWS" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white" alt="Bash" />
+  <br />
+  Version Control · Cloud Fundamentals · Shell Scripting
 </p>
 
 
