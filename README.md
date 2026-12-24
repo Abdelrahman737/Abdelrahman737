@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Full-height animated wave banner; edit assets/profile-banner.svg to customize. -->
-<img src="./assets/profile-banner.svg" alt="Hi, I'm Abdelrahman Amr — AI Engineer | Data Engineer" width="100%" />
+<!-- Profile banner using Capsule Render. -->
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=230&amp;color=0:4A2B69,100:346E7B&amp;text=Hi%2C%20I%27m%20Abdelrahman%20Amr&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=48&amp;desc=AI%20Engineer%20%7C%20Data%20Engineer&amp;descSize=23&amp;descAlignY=72&amp;section=header&amp;animation=fadeIn" alt="Hi, I'm Abdelrahman Amr — AI Engineer | Data Engineer" width="100%" />
 
 <!-- Animated Typing -->
 <div align="center">
