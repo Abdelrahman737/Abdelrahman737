@@ -46,53 +46,56 @@ I'm passionate about **building intelligent systems, developing efficient data p
 
 
 
-<h2 align="center">Technical Skills</h2>
+## Technical Skills
 
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="./assets/icons/python.svg" width="48" height="48" alt="Python" />
-  <img src="./assets/icons/cplusplus.svg" width="48" height="48" alt="C++" />
-  <img src="./assets/icons/php.svg" width="48" height="48" alt="PHP" />
-</p>
+**AI & Machine Learning**
 
-<h3 align="center">Machine Learning &amp; Data</h3>
-<p align="center">
-  <img src="./assets/icons/scikitlearn.svg" width="48" height="48" alt="Scikit-learn" />
-  <img src="./assets/icons/pandas.svg" width="48" height="48" alt="Pandas" />
-  <img src="./assets/icons/numpy.svg" width="48" height="48" alt="NumPy" />
-  <img src="./assets/icons/matplotlib.svg" width="48" height="48" alt="Matplotlib" />
-  <img src="./assets/icons/seaborn.svg" width="48" height="48" alt="Seaborn" />
-  <img src="./assets/icons/jupyter.svg" width="48" height="48" alt="Jupyter" />
-  <img src="./assets/icons/mysql.svg" width="48" height="48" alt="MySQL" />
-  <img src="./assets/icons/excel.svg" width="48" height="48" alt="Excel" />
-  <img src="./assets/icons/powerbi.svg" width="48" height="48" alt="Power BI" />
-</p>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F89939?style=flat-square&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-D6A315?style=flat-square&logo=huggingface&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-8B5CF6?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-6366F1?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-0D9488?style=flat-square)
 
-<h3 align="center">Backend</h3>
-<p align="center">
-  <img src="./assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" />
-  <img src="./assets/icons/n8n.svg" width="48" height="48" alt="n8n" />
-</p>
+Model Training · Evaluation · Sentence Transformers
 
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="./assets/icons/html5.svg" width="48" height="48" alt="HTML5" />
-  <img src="./assets/icons/css3.svg" width="48" height="48" alt="CSS3" />
-  <img src="./assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" />
-  <img src="./assets/icons/react.svg" width="48" height="48" alt="React" />
-</p>
+---
 
-<h3 align="center">DevOps</h3>
-<p align="center">
-  <img src="./assets/icons/docker.svg" width="48" height="48" alt="Docker" />
-  <img src="./assets/icons/linux.svg" width="48" height="48" alt="Linux" />
-  <img src="./assets/icons/git.svg" width="48" height="48" alt="Git" />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/github-dark.svg" />
-    <img src="./assets/icons/github-light.svg" width="48" height="48" alt="GitHub" />
-  </picture>
-  <img src="./assets/icons/aws.svg" width="48" height="48" alt="AWS" />
-</p>
+**Data Engineering & Analytics**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-6366F1?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-4D9BC3?style=flat-square&logo=numpy&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-CA9900?style=flat-square)
+
+Data Pipelines · Feature Engineering · Data Modeling
+
+---
+
+**Backend & Automation**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20APIs-2563EB?style=flat-square)
+![Scrapy](https://img.shields.io/badge/Scrapy-60A33E?style=flat-square&logo=scrapy&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-2988A8?style=flat-square&logo=pytest&logoColor=white)
+
+LLM Integration · JWT · Web Scraping · API Testing
+
+---
+
+**Development & Infrastructure**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292E?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+Version Control · Cloud Fundamentals · Shell Scripting
 
 ---
 
