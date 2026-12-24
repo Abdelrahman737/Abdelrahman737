@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm Abdelrahman Amr</title>
+  <desc id="desc">Animated typing greeting, AI Engineer and Data Engineer, on a full-height purple-to-teal wave banner.</desc>
+  <defs>
+    <linearGradient id="bannerGradient" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#4A2B69"/>
+      <stop offset="100%" stop-color="#346E7B"/>
+    </linearGradient>
+    <clipPath id="typingClip">
+      <rect class="typing-reveal" x="241" y="45" width="720" height="80"/>
+    </clipPath>
+    <style>
+      .typing-reveal { animation: typing 6s steps(22,end) infinite; }
+      .typing-caret { animation: caret-travel 6s steps(22,end) infinite, blink .85s step-end infinite; }
+      @keyframes typing {
+        0% { width: 0; }
+        48%, 95%, 100% { width: 720px; }
+      }
+      @keyframes caret-travel {
+        0% { transform: translateX(0); }
+        48%, 95%, 100% { transform: translateX(720px); }
+      }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .typing-reveal { animation: none; width: 720px; }
+        .typing-caret { animation: none; opacity: 0; }
+      }
+    </style>
+  </defs>
+  <path fill="url(#bannerGradient)" d="M0 0H1200V194C1050 252 936 175 773 197S475 246 301 200 97 174 0 214Z"/>
+  <path fill="#ffffff" fill-opacity=".055" d="M0 0H1200V174C1027 232 904 155 750 180S442 219 284 181 89 164 0 197Z"/>
+  <text x="241" y="105" fill="#ffffff" font-family="Fira Code,DejaVu Sans Mono,Consolas,monospace" font-weight="700" font-size="52" textLength="720" lengthAdjust="spacingAndGlyphs" clip-path="url(#typingClip)">Hi, I'm Abdelrahman Amr</text>
+  <rect class="typing-caret" x="241" y="58" width="3" height="58" rx="1.5" fill="#ffffff"/>
+  <text x="600" y="157" text-anchor="middle" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="500">AI Engineer | Data Engineer</text>
+</svg>
