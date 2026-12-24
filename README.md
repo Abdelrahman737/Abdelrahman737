@@ -1,11 +1,7 @@
 <div align="center">
 
-<!-- Profile banner: update the text or colors in the Capsule Render URL to customize it. -->
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=105&amp;color=0:4A2B69,100:346E7B&amp;section=header" alt="" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=46&amp;duration=2800&amp;pause=1800&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=750&amp;height=76&amp;lines=Abdelrahman+Amr" alt="Abdelrahman Amr" />
-
-<h3 align="center">AI Engineer | Data Engineer</h3>
+<!-- Full-height animated wave banner; edit assets/profile-banner.svg to customize. -->
+<img src="./assets/profile-banner.svg" alt="Hi, I'm Abdelrahman Amr — AI Engineer | Data Engineer" width="100%" />
 
 <!-- Animated Typing -->
 <div align="center">
