@@ -3,7 +3,6 @@
 <!-- Profile banner using Capsule Render. -->
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=230&amp;color=0:4A2B69,100:346E7B&amp;text=Hi%2C%20I%27m%20Abdelrahman%20Amr&amp;fontColor=FFFFFF&amp;fontSize=42&amp;fontAlignY=48&amp;desc=AI%20Engineer%20%7C%20Data%20Engineer&amp;descSize=23&amp;descAlignY=72&amp;section=header&amp;animation=fadeIn" alt="Hi, I'm Abdelrahman Amr — AI Engineer | Data Engineer" width="100%" />
 
-
 <!-- Animated Typing -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=1100&color=58A6FF&center=true&vCenter=true&width=750&height=55&lines=Building+AI-Powered+Applications;RAG+Systems+%7C+LLM+Integration;Data+Pipelines+%7C+ETL+%7C+Automation;Turning+Data+into+Intelligent+Solutions" alt="Typing Animation" />
